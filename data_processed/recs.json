@@ -1,0 +1,160 @@
+{
+  "-1": {
+    "cluster_name": "Avg_Open_To_Buy-Focused",
+    "count": 1175,
+    "products": [
+      {
+        "title": "Basic Saver Plan",
+        "summary": "Starter plan to build savings",
+        "cta": "Learn more"
+      }
+    ],
+    "explain": [
+      "Avg_Open_To_Buy is higher than average (9959)",
+      "Credit_Limit is higher than average (11025)",
+      "AvgUtilization is lower than average (0)"
+    ]
+  },
+  "0": {
+    "cluster_name": "High Spenders",
+    "count": 206,
+    "products": [
+      {
+        "title": "Spend Analyzer",
+        "summary": "Detailed insights to reduce discretionary spend",
+        "cta": "Open Spend Analyzer"
+      },
+      {
+        "title": "Short-term Savings Bucket",
+        "summary": "Auto-save small % of each transaction",
+        "cta": "Enable Saver"
+      }
+    ],
+    "explain": [
+      "TotalTransactionAmount is higher than average (14446)",
+      "Avg_Open_To_Buy is higher than average (8658)",
+      "Credit_Limit is higher than average (9959)"
+    ]
+  },
+  "1": {
+    "cluster_name": "High Spenders",
+    "count": 249,
+    "products": [
+      {
+        "title": "Spend Analyzer",
+        "summary": "Detailed insights to reduce discretionary spend",
+        "cta": "Open Spend Analyzer"
+      },
+      {
+        "title": "Short-term Savings Bucket",
+        "summary": "Auto-save small % of each transaction",
+        "cta": "Enable Saver"
+      }
+    ],
+    "explain": [
+      "TotalTransactionAmount is higher than average (14357)",
+      "Avg_Open_To_Buy is higher than average (7469)",
+      "Credit_Limit is higher than average (8881)"
+    ]
+  },
+  "2": {
+    "cluster_name": "High Spenders",
+    "count": 160,
+    "products": [
+      {
+        "title": "Spend Analyzer",
+        "summary": "Detailed insights to reduce discretionary spend",
+        "cta": "Open Spend Analyzer"
+      },
+      {
+        "title": "Short-term Savings Bucket",
+        "summary": "Auto-save small % of each transaction",
+        "cta": "Enable Saver"
+      }
+    ],
+    "explain": [
+      "TotalTransactionAmount is higher than average (15051)",
+      "Avg_Open_To_Buy is higher than average (8958)",
+      "Credit_Limit is higher than average (10673)"
+    ]
+  },
+  "3": {
+    "cluster_name": "High Spenders",
+    "count": 154,
+    "products": [
+      {
+        "title": "Spend Analyzer",
+        "summary": "Detailed insights to reduce discretionary spend",
+        "cta": "Open Spend Analyzer"
+      },
+      {
+        "title": "Short-term Savings Bucket",
+        "summary": "Auto-save small % of each transaction",
+        "cta": "Enable Saver"
+      }
+    ],
+    "explain": [
+      "Avg_Open_To_Buy is higher than average (8324)",
+      "Credit_Limit is higher than average (9862)",
+      "TotalTransactionAmount is higher than average (7891)"
+    ]
+  },
+  "4": {
+    "cluster_name": "Credit-Heavy / High Utilization",
+    "count": 238,
+    "products": [
+      {
+        "title": "Debt Optimization Plan",
+        "summary": "Reduce revolving balance & interest",
+        "cta": "See Plan"
+      },
+      {
+        "title": "Balance Transfer Offer",
+        "summary": "Lower interest transfer options",
+        "cta": "Apply"
+      }
+    ],
+    "explain": [
+      "AvgUtilization is higher than average (0)",
+      "RelationshipCount is lower than average (1)",
+      "Avg_Open_To_Buy is lower than average (1307)"
+    ]
+  },
+  "5": {
+    "cluster_name": "High Spenders",
+    "count": 175,
+    "products": [
+      {
+        "title": "Spend Analyzer",
+        "summary": "Detailed insights to reduce discretionary spend",
+        "cta": "Open Spend Analyzer"
+      },
+      {
+        "title": "Short-term Savings Bucket",
+        "summary": "Auto-save small % of each transaction",
+        "cta": "Enable Saver"
+      }
+    ],
+    "explain": [
+      "Avg_Open_To_Buy is higher than average (8816)",
+      "Credit_Limit is higher than average (9959)",
+      "TotalTransactionAmount is higher than average (7904)"
+    ]
+  },
+  "6": {
+    "cluster_name": "ContactsLast12M-Focused",
+    "count": 7770,
+    "products": [
+      {
+        "title": "Basic Saver Plan",
+        "summary": "Starter plan to build savings",
+        "cta": "Learn more"
+      }
+    ],
+    "explain": [
+      "ContactsLast12M is higher than average (3)",
+      "Avg_Open_To_Buy: 2740",
+      "AvgUtilization: 0"
+    ]
+  }
+}

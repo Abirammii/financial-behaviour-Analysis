@@ -1,0 +1,122 @@
+{
+  "-1": {
+    "cluster_id": -1,
+    "count": 1175,
+    "auto_name": "Avg_Open_To_Buy-Focused",
+    "top_features": [
+      "Avg_Open_To_Buy",
+      "Credit_Limit",
+      "AvgUtilization"
+    ],
+    "reasons": [
+      "Avg_Open_To_Buy is higher than average (9959)",
+      "Credit_Limit is higher than average (11025)",
+      "AvgUtilization is lower than average (0)"
+    ]
+  },
+  "0": {
+    "cluster_id": 0,
+    "count": 206,
+    "auto_name": "High Spenders",
+    "top_features": [
+      "TotalTransactionAmount",
+      "Avg_Open_To_Buy",
+      "Credit_Limit"
+    ],
+    "reasons": [
+      "TotalTransactionAmount is higher than average (14446)",
+      "Avg_Open_To_Buy is higher than average (8658)",
+      "Credit_Limit is higher than average (9959)"
+    ]
+  },
+  "1": {
+    "cluster_id": 1,
+    "count": 249,
+    "auto_name": "High Spenders",
+    "top_features": [
+      "TotalTransactionAmount",
+      "Avg_Open_To_Buy",
+      "Credit_Limit"
+    ],
+    "reasons": [
+      "TotalTransactionAmount is higher than average (14357)",
+      "Avg_Open_To_Buy is higher than average (7469)",
+      "Credit_Limit is higher than average (8881)"
+    ]
+  },
+  "2": {
+    "cluster_id": 2,
+    "count": 160,
+    "auto_name": "High Spenders",
+    "top_features": [
+      "TotalTransactionAmount",
+      "Avg_Open_To_Buy",
+      "Credit_Limit"
+    ],
+    "reasons": [
+      "TotalTransactionAmount is higher than average (15051)",
+      "Avg_Open_To_Buy is higher than average (8958)",
+      "Credit_Limit is higher than average (10673)"
+    ]
+  },
+  "3": {
+    "cluster_id": 3,
+    "count": 154,
+    "auto_name": "High Spenders",
+    "top_features": [
+      "Avg_Open_To_Buy",
+      "Credit_Limit",
+      "TotalTransactionAmount"
+    ],
+    "reasons": [
+      "Avg_Open_To_Buy is higher than average (8324)",
+      "Credit_Limit is higher than average (9862)",
+      "TotalTransactionAmount is higher than average (7891)"
+    ]
+  },
+  "4": {
+    "cluster_id": 4,
+    "count": 238,
+    "auto_name": "Credit-Heavy / High Utilization",
+    "top_features": [
+      "AvgUtilization",
+      "RelationshipCount",
+      "Avg_Open_To_Buy"
+    ],
+    "reasons": [
+      "AvgUtilization is higher than average (0)",
+      "RelationshipCount is lower than average (1)",
+      "Avg_Open_To_Buy is lower than average (1307)"
+    ]
+  },
+  "5": {
+    "cluster_id": 5,
+    "count": 175,
+    "auto_name": "High Spenders",
+    "top_features": [
+      "Avg_Open_To_Buy",
+      "Credit_Limit",
+      "TotalTransactionAmount"
+    ],
+    "reasons": [
+      "Avg_Open_To_Buy is higher than average (8816)",
+      "Credit_Limit is higher than average (9959)",
+      "TotalTransactionAmount is higher than average (7904)"
+    ]
+  },
+  "6": {
+    "cluster_id": 6,
+    "count": 7770,
+    "auto_name": "ContactsLast12M-Focused",
+    "top_features": [
+      "ContactsLast12M",
+      "Avg_Open_To_Buy",
+      "AvgUtilization"
+    ],
+    "reasons": [
+      "ContactsLast12M is higher than average (3)",
+      "Avg_Open_To_Buy: 2740",
+      "AvgUtilization: 0"
+    ]
+  }
+}
